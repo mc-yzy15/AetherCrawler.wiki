@@ -11,8 +11,10 @@
 
 示例编辑流程：
     # 创建新文档
+```bash
     git clone https://github.com/yourorg/AetherCrawler.wiki.git
     code ./new_page.md
+```
 
 ## 🌐 知识架构
 ◼ 核心模块  
