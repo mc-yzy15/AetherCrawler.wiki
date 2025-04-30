@@ -49,4 +49,4 @@
 
 ## 🙌 致谢声明
 特别感谢所有参与文档建设的开发者，您的每次编辑都在推动开源社区进步。查看完整贡献者名单：  
-https://github.com/yourorg/AetherCrawler/graphs/contributors
+https://github.com/mc-yzy15/AetherCrawler/graphs/contributors
